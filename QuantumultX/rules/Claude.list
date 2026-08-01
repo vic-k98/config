@@ -1,0 +1,17 @@
+# === Claude 核心与网页端域名 ===
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.usercontent.com
+
+# === Anthropic API 与 CLI 核心服务 (Claude Code 依赖) ===
+DOMAIN,api.anthropic.com
+DOMAIN-SUFFIX,anthropic.com
+
+# === 认证、账号管理与支付 (登录与 Billing) ===
+DOMAIN,auth.anthropic.com
+DOMAIN,billing.stripe.com
+
+# === 静态资源、CDN 与数据监控 (解决加载慢/报错 Socket Closed) ===
+DOMAIN,cdn.usefathom.com
+DOMAIN-SUFFIX,statsig.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
