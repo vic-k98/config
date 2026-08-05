@@ -12,15 +12,11 @@ HOST-SUFFIX,v2.nanoport.xyz,Airport
 HOST-SUFFIX,v3.nanoport.xyz,Airport
 HOST-SUFFIX,v4.nanoport.xyz,Airport
 HOST-SUFFIX,v5.nanoport.xyz,Airport
+HOST-SUFFIX,kitty.fo,Airport
+HOST-SUFFIX,shlii.io,Airport
 
 # VPS
 HOST-SUFFIX,vultr.com,VPS
-
-# IP 检测
-HOST-SUFFIX,whoer.net,IPinfo
-HOST-SUFFIX,bgp.he.net,IPinfo
-HOST-SUFFIX,ipinfo.io,IPinfo
-HOST-SUFFIX,whatismyipaddress.com,IPinfo
 
 # 其他
 HOST-SUFFIX,bit.ly,Other
