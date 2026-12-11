@@ -16,3 +16,8 @@ DOMAIN,cdn.usefathom.com
 DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
+
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,statsigapi.net
