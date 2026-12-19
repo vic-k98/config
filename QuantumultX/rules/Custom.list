@@ -14,7 +14,8 @@ HOST-SUFFIX,v4.nanoport.xyz,Airport
 HOST-SUFFIX,v5.nanoport.xyz,Airport
 HOST-SUFFIX,kitty.fo,Airport
 HOST-SUFFIX,shlii.io,Airport
-HOST-SUFFIX,yfjc.com,HOST-SUFFIX,
+HOST-SUFFIX,yfjc.com,Airport
+HOST-SUFFIX,xn--4gqx1hgtfdmt.com,Airport
 
 # VPS
 HOST-SUFFIX,vultr.com,VPS
