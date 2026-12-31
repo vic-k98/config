@@ -1,0 +1,108 @@
+{
+  "schema": 2,
+  "meta": {
+    "name": "personal-remote-work",
+    "display_name": "远程办公稳定自愈",
+    "config_target": {
+      "kind": "shadowrocket_conf",
+      "repo": "vic-k98/config",
+      "branch": "main",
+      "path": "Shadowrocket/AI-Optimization.conf",
+      "sync_mode": "dry_run",
+      "dry_run_first": true,
+      "managed_groups": [],
+      "managed_url_port": 18784,
+      "managed_resource": "/SrctlManaged.conf"
+    },
+    "profile_source": {
+      "repo": "vic-k98/config",
+      "branch": "main",
+      "path": "ShadowrocketHelm/profile.json"
+    }
+  },
+  "probes": {
+    "domestic": [
+      "https://www.baidu.com/"
+    ],
+    "overseas": [
+      "https://www.gstatic.com/generate_204",
+      "https://github.com/"
+    ],
+    "scenarios": {
+      "ai": [
+        {
+          "name": "ChatGPT",
+          "url": "https://chatgpt.com/"
+        },
+        {
+          "name": "Claude",
+          "url": "https://api.anthropic.com/v1/models"
+        },
+        {
+          "name": "Gemini",
+          "url": "https://generativelanguage.googleapis.com/"
+        }
+      ],
+      "download": [
+        {
+          "name": "CloudflareSpeed",
+          "url": "https://speed.cloudflare.com/__down?bytes=1024"
+        }
+      ]
+    },
+    "proxy_port": null
+  },
+  "airports": {
+    "aliases": {},
+    "monthly_cost": {},
+    "renewal_prefs": {},
+    "refresh_interval_hours": 24,
+    "low_quota_warn_pct": 20,
+    "low_quota_reset_pct": 25,
+    "expiry_buckets_days": [
+      3,
+      7,
+      14
+    ],
+    "stale_hours": 48,
+    "info_entry_pattern": "到期|剩余|官网|群组|工单|套餐|最新|立即|目前|阁下|本站|加群|电报|更新|注册|每月|通知|客服",
+    "scoring": {
+      "weights": {
+        "availability": 60,
+        "latency": 30,
+        "jitter": 10
+      },
+      "min_samples": 5,
+      "min_availability": 0.8,
+      "degraded_fail_ratio": 0.4
+    }
+  },
+  "group_policies": {},
+  "protected_apps": [
+    {
+      "id": "orca-relay",
+      "display_name": "Orca Relay",
+      "domains": [
+        "relay.onorca.dev",
+        "push.onorca.dev"
+      ],
+      "expected_ips": [],
+      "dns_server": null,
+      "direct_probe_url": "https://relay.onorca.dev/",
+      "guard_reconnect": true,
+      "builtin_checker": "orca_relay_log"
+    }
+  ],
+  "healing": {
+    "mode": "auto",
+    "samples": 3,
+    "cpu_threshold": 80.0,
+    "max_consecutive_failures": 2,
+    "daily_max_attempts": 3,
+    "fast_retest_enabled": true,
+    "fast_retest_delay_s": 20,
+    "connectivity_test_cooldown_s": 600,
+    "connectivity_test_wait_s": 12,
+    "reconnect_cooldown_s": 1800
+  }
+}
